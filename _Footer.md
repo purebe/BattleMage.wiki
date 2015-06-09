@@ -1,1 +1,1 @@
-![White](https://raw.githubusercontent.com/purebe/BattleMage/master/textures/white_symbol.png) - White | ![Black](https://raw.githubusercontent.com/purebe/BattleMage/master/textures/black_symbol.png) - Black | ![Chaos](https://raw.githubusercontent.com/purebe/BattleMage/master/textures/chaos_symbol.png) - Chaos | ![Nature](https://raw.githubusercontent.com/purebe/BattleMage/master/textures/nature_symbol.png) - Nature | ![Power](https://raw.githubusercontent.com/purebe/BattleMage/master/textures/power_symbol.png) - Power
+ 
