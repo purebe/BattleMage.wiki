@@ -1,5 +1,5 @@
-| Left-Aligned  | Center Aligned  | Right Aligned |
-| :------------ |:---------------:| -----:|
+| Spell Name  | Incantation  | Description |
+| :------------ |:------------------------:| -----------------:|
 | ![Artillery Cattle](https://raw.githubusercontent.com/purebe/BattleMage/master/textures/artillerycattle_icon.png) | White, Black, Chaos, Nature, Power | Launches a lovely exploding baby cow at the target. |
 | ![Fly](https://raw.githubusercontent.com/purebe/BattleMage/master/textures/fly_icon.png) | Chaos, Chaos, Chaos, White, Power | Launches the player high into the sky and granting temporary flight. |
 | ![Gust](https://raw.githubusercontent.com/purebe/BattleMage/master/textures/gust_icon.png) | Black, Power, Black, Chaos, Black | Sends an arcing force of wind outward from the player knocking entities back and dealing a marginal amount of damage. |
